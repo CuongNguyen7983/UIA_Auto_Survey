@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "UIT • Điền nhanh khảo sát",
+  "version": "1.1.3",
+  "description": "Điền nhanh hoặc tự động nộp lần lượt các phiếu giảng dạy UIT khi bạn bắt đầu.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://portal.uit.edu.vn/khao-sat*",
+        "https://portal.uit.edu.vn/sinh-vien/khao-sat-giang-day*"
+      ],
+      "js": [
+        "survey.js"
+      ]
+    }
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "service_worker": "background.js"
+  }
+}
